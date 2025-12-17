@@ -1,0 +1,749 @@
+ -- Copyright (C) 1991-2013 Altera Corporation
+ -- Your use of Altera Corporation's design tools, logic functions 
+ -- and other software and tools, and its AMPP partner logic 
+ -- functions, and any output files from any of the foregoing 
+ -- (including device programming or simulation files), and any 
+ -- associated documentation or information are expressly subject 
+ -- to the terms and conditions of the Altera Program License 
+ -- Subscription Agreement, Altera MegaCore Function License 
+ -- Agreement, or other applicable license agreement, including, 
+ -- without limitation, that your use is for the sole purpose of 
+ -- programming logic devices manufactured by Altera and sold by 
+ -- Altera or its authorized distributors.  Please refer to the 
+ -- applicable agreement for further details.
+ -- 
+ -- This is a Quartus II output file. It is for reporting purposes only, and is
+ -- not intended for use as a Quartus II input file. This file cannot be used
+ -- to make Quartus II pin assignments - for instructions on how to make pin
+ -- assignments, please see Quartus II help.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- NC            : No Connect. This pin has no internal connection to the device.
+ -- DNU           : Do Not Use. This pin MUST NOT be connected.
+ -- VCCPGM        : Dedicated power pin for configuration, which MUST be connected to 1.8V, 2.5V or 3.0V depending on the requirements of the configuration device.
+ -- VCCINT        : Dedicated power pin, which MUST be connected to VCC  (1.2V).
+ -- VCCIO         : Dedicated power pin, which MUST be connected to VCC
+ --                 of its bank.
+ --					Bank 3:		2.5V
+ --					Bank 4:		2.5V
+ --					Bank 5:		2.5V
+ --					Bank 6:		2.5V
+ --					Bank 7:		2.5V
+ --					Bank 8:	2.5V
+ --					Bank 9:	2.5V
+ -- RREF          : External reference resistor for the quad, MUST be connected to
+ --                 GND via a 2k Ohm resistor.
+ -- GND           : Dedicated ground pin. Dedicated GND pins MUST be connected to GND.
+ --					It can also be used to report unused dedicated pins. The connection
+ --					on the board for unused dedicated pins depends on whether this will
+ --					be used in a future design. One example is device migration. When
+ --					using device migration, refer to the device pin-tables. If it is a
+ --					GND pin in the pin table or if it will not be used in a future design
+ --					for another purpose the it MUST be connected to GND. If it is an unused
+ --					dedicated pin, then it can be connected to a valid signal on the board
+ --					(low, high, or toggling) if that signal is required for a different
+ --					revision of the design.
+ -- GND+          : Unused input pin. It can also be used to report unused dual-purpose pins.
+ --					This pin should be connected to GND. It may also be connected  to a
+ --					valid signal  on the board  (low, high, or toggling)  if that signal
+ --					is required for a different revision of the design.
+ -- GND*          : Unused  I/O  pin.   For transceiver I/O banks, connect each pin marked GND*
+ --           	    either individually through a 10k Ohm resistor to GND or tie all pins
+ --           	    together and connect through a single 10k Ohm resistor to GND.
+ -- RESERVED      : Unused I/O pin, which MUST be left unconnected.
+ -- RESERVED_INPUT    : Pin is tri-stated and should be connected to the board.
+ -- RESERVED_INPUT_WITH_WEAK_PULLUP    : Pin is tri-stated with internal weak pull-up resistor.
+ -- RESERVED_INPUT_WITH_BUS_HOLD       : Pin is tri-stated with bus-hold circuitry.
+ -- RESERVED_OUTPUT_DRIVEN_HIGH        : Pin is output driven high.
+ -- GXB_GND*      : Unused GXB Receiver or dedicated reference clock pin. This pin
+ --                 must be connected to GXB_GND through a 10k Ohm resistor.
+ -- GXB_NC        : Unused GXB Transmitter or dedicated clock output pin. This pin
+ --                 must not be connected.
+ ---------------------------------------------------------------------------------
+
+
+
+ ---------------------------------------------------------------------------------
+ -- Pin directions (input, output or bidir) are based on device operating in user mode.
+ ---------------------------------------------------------------------------------
+
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+CHIP  "Encrypt"  ASSIGNED TO AN: EP4CGX50DF27C6
+
+Pin Name/Usage               : Location  : Dir.   : I/O Standard      : Voltage : I/O Bank  : User Assignment
+-------------------------------------------------------------------------------------------------------------
+shifted[109]                 : A2        : output : 2.5 V             :         : 8         : N              
+in[4]                        : A3        : input  : 2.5 V             :         : 8         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : A4        :        :                   :         : 8         :                
+in[121]                      : A5        : input  : 2.5 V             :         : 8         : N              
+in[85]                       : A6        : input  : 2.5 V             :         : 8         : N              
+shifted[25]                  : A7        : output : 2.5 V             :         : 8         : N              
+in[115]                      : A8        : input  : 2.5 V             :         : 8         : N              
+shifted[21]                  : A9        : output : 2.5 V             :         : 8         : N              
+in[89]                       : A10       : input  : 2.5 V             :         : 8         : N              
+in[54]                       : A11       : input  : 2.5 V             :         : 8         : N              
+in[72]                       : A12       : input  : 2.5 V             :         : 8         : N              
+shifted[69]                  : A13       : output : 2.5 V             :         : 8         : N              
+GND+                         : A14       :        :                   :         : 7         :                
+in[51]                       : A15       : input  : 2.5 V             :         : 7         : N              
+in[90]                       : A16       : input  : 2.5 V             :         : 7         : N              
+shifted[7]                   : A17       : output : 2.5 V             :         : 7         : N              
+shifted[10]                  : A18       : output : 2.5 V             :         : 7         : N              
+in[24]                       : A19       : input  : 2.5 V             :         : 7         : N              
+shifted[119]                 : A20       : output : 2.5 V             :         : 7         : N              
+shifted[20]                  : A21       : output : 2.5 V             :         : 7         : N              
+in[84]                       : A22       : input  : 2.5 V             :         : 7         : N              
+shifted[100]                 : A23       : output : 2.5 V             :         : 7         : N              
+shifted[98]                  : A24       : output : 2.5 V             :         : 7         : N              
+shifted[13]                  : A25       : output : 2.5 V             :         : 7         : N              
+GXB_GND*                     : AA1       :        :                   :         : QL0       :                
+GXB_GND*                     : AA2       :        :                   :         : QL0       :                
+VCCL_GXB                     : AA3       : power  :                   : 1.2V    :           :                
+VCCL_GXB                     : AA4       : power  :                   : 1.2V    :           :                
+nSTATUS                      : AA5       :        :                   :         : 3         :                
+MSEL0                        : AA6       :        :                   :         : 3         :                
+NC                           : AA7       :        :                   :         :           :                
+NC                           : AA8       :        :                   :         :           :                
+NC                           : AA9       :        :                   :         :           :                
+VCCIO3                       : AA10      : power  :                   : 2.5V    : 3         :                
+VCCIO3                       : AA11      : power  :                   : 2.5V    : 3         :                
+VCCIO3                       : AA12      : power  :                   : 2.5V    : 3         :                
+VCCIO3                       : AA13      : power  :                   : 2.5V    : 3         :                
+VCCIO3                       : AA14      : power  :                   : 2.5V    : 3         :                
+GND                          : AA15      : gnd    :                   :         :           :                
+VCCIO4                       : AA16      : power  :                   : 2.5V    : 4         :                
+GND                          : AA17      : gnd    :                   :         :           :                
+VCCIO4                       : AA18      : power  :                   : 2.5V    : 4         :                
+VCCIO4                       : AA19      : power  :                   : 2.5V    : 4         :                
+GND                          : AA20      : gnd    :                   :         :           :                
+in[35]                       : AA21      : input  : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AA22      :        :                   :         : 4         :                
+in[101]                      : AA23      : input  : 2.5 V             :         : 5         : N              
+shifted[88]                  : AA24      : output : 2.5 V             :         : 5         : N              
+shifted[75]                  : AA25      : output : 2.5 V             :         : 5         : N              
+shifted[19]                  : AA26      : output : 2.5 V             :         : 5         : N              
+GND                          : AB1       : gnd    :                   :         :           :                
+GND                          : AB2       : gnd    :                   :         :           :                
+NC                           : AB3       :        :                   :         :           :                
+NC                           : AB4       :        :                   :         :           :                
+shifted[107]                 : AB5       : output : 2.5 V             :         : 3         : N              
+CONF_DONE                    : AB6       :        :                   :         : 3         :                
+shifted[113]                 : AB7       : output : 2.5 V             :         : 3         : N              
+NC                           : AB8       :        :                   :         :           :                
+in[82]                       : AB9       : input  : 2.5 V             :         : 3         : N              
+GND                          : AB10      : gnd    :                   :         :           :                
+in[27]                       : AB11      : input  : 2.5 V             :         : 3         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AB12      :        :                   :         : 3         :                
+GND                          : AB13      : gnd    :                   :         :           :                
+shifted[8]                   : AB14      : output : 2.5 V             :         : 4         : N              
+NC                           : AB15      :        :                   :         :           :                
+GND                          : AB16      : gnd    :                   :         :           :                
+VCCIO4                       : AB17      : power  :                   : 2.5V    : 4         :                
+shifted[67]                  : AB18      : output : 2.5 V             :         : 4         : N              
+GND                          : AB19      : gnd    :                   :         :           :                
+NC                           : AB20      :        :                   :         :           :                
+in[53]                       : AB21      : input  : 2.5 V             :         : 4         : N              
+GND                          : AB22      : gnd    :                   :         :           :                
+shifted[61]                  : AB23      : output : 2.5 V             :         : 5         : N              
+shifted[12]                  : AB24      : output : 2.5 V             :         : 5         : N              
+GND                          : AB25      : gnd    :                   :         :           :                
+in[107]                      : AB26      : input  : 2.5 V             :         : 5         : N              
+RREF                         : AC1       :        :                   :         :           :                
+GND                          : AC2       : gnd    :                   :         :           :                
+VCCA_GXB                     : AC3       : power  :                   : 2.5V    :           :                
+in[11]                       : AC4       : input  : 2.5 V             :         : 3         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AC5       :        :                   :         : 3         :                
+shifted[58]                  : AC6       : output : 2.5 V             :         : 3         : N              
+~ALTERA_NCEO~ / RESERVED_OUTPUT_OPEN_DRAIN : AC7       : output : 2.5 V             :         : 3         : N              
+GND                          : AC8       : gnd    :                   :         :           :                
+shifted[22]                  : AC9       : output : 2.5 V             :         : 3         : N              
+shifted[43]                  : AC10      : output : 2.5 V             :         : 3         : N              
+shifted[59]                  : AC11      : output : 2.5 V             :         : 3         : N              
+in[111]                      : AC12      : input  : 2.5 V             :         : 3         : N              
+shifted[24]                  : AC13      : output : 2.5 V             :         : 3         : N              
+shifted[66]                  : AC14      : output : 2.5 V             :         : 4         : N              
+NC                           : AC15      :        :                   :         :           :                
+shifted[55]                  : AC16      : output : 2.5 V             :         : 4         : N              
+in[40]                       : AC17      : input  : 2.5 V             :         : 4         : N              
+shifted[83]                  : AC18      : output : 2.5 V             :         : 4         : N              
+in[1]                        : AC19      : input  : 2.5 V             :         : 4         : N              
+shifted[0]                   : AC20      : output : 2.5 V             :         : 4         : N              
+shifted[17]                  : AC21      : output : 2.5 V             :         : 4         : N              
+in[99]                       : AC22      : input  : 2.5 V             :         : 4         : N              
+shifted[111]                 : AC23      : output : 2.5 V             :         : 5         : N              
+in[44]                       : AC24      : input  : 2.5 V             :         : 5         : N              
+in[108]                      : AC25      : input  : 2.5 V             :         : 5         : N              
+shifted[76]                  : AC26      : output : 2.5 V             :         : 5         : N              
+GND                          : AD1       : gnd    :                   :         :           :                
+VCCL_GXB                     : AD2       : power  :                   : 1.2V    :           :                
+shifted[47]                  : AD3       : output : 2.5 V             :         : 3         : N              
+in[79]                       : AD4       : input  : 2.5 V             :         : 3         : N              
+in[50]                       : AD5       : input  : 2.5 V             :         : 3         : N              
+shifted[18]                  : AD6       : output : 2.5 V             :         : 3         : N              
+shifted[114]                 : AD7       : output : 2.5 V             :         : 3         : N              
+in[26]                       : AD8       : input  : 2.5 V             :         : 3         : N              
+shifted[96]                  : AD9       : output : 2.5 V             :         : 3         : N              
+in[10]                       : AD10      : input  : 2.5 V             :         : 3         : N              
+shifted[79]                  : AD11      : output : 2.5 V             :         : 3         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD12      :        :                   :         : 3         :                
+in[120]                      : AD13      : input  : 2.5 V             :         : 3         : N              
+shifted[72]                  : AD14      : output : 2.5 V             :         : 4         : N              
+NC                           : AD15      :        :                   :         :           :                
+in[119]                      : AD16      : input  : 2.5 V             :         : 4         : N              
+shifted[91]                  : AD17      : output : 2.5 V             :         : 4         : N              
+shifted[1]                   : AD18      : output : 2.5 V             :         : 4         : N              
+in[67]                       : AD19      : input  : 2.5 V             :         : 4         : N              
+in[123]                      : AD20      : input  : 2.5 V             :         : 4         : N              
+in[81]                       : AD21      : input  : 2.5 V             :         : 4         : N              
+in[0]                        : AD22      : input  : 2.5 V             :         : 4         : N              
+shifted[35]                  : AD23      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD24      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AD25      :        :                   :         : 5         :                
+shifted[28]                  : AD26      : output : 2.5 V             :         : 5         : N              
+in[6]                        : AE1       : input  : 2.5 V             :         : 3         : N              
+in[62]                       : AE2       : input  : 2.5 V             :         : 3         : N              
+shifted[6]                   : AE3       : output : 2.5 V             :         : 3         : N              
+GND                          : AE4       : gnd    :                   :         :           :                
+in[86]                       : AE5       : input  : 2.5 V             :         : 3         : N              
+shifted[86]                  : AE6       : output : 2.5 V             :         : 3         : N              
+in[103]                      : AE7       : input  : 2.5 V             :         : 3         : N              
+GND                          : AE8       : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE9       :        :                   :         : 3         :                
+in[92]                       : AE10      : input  : 2.5 V             :         : 3         : N              
+shifted[23]                  : AE11      : output : 2.5 V             :         : 3         : N              
+GND                          : AE12      : gnd    :                   :         :           :                
+shifted[124]                 : AE13      : output : 2.5 V             :         : 3         : N              
+in[66]                       : AE14      : input  : 2.5 V             :         : 4         : N              
+shifted[62]                  : AE15      : output : 2.5 V             :         : 4         : N              
+GND                          : AE16      : gnd    :                   :         :           :                
+in[59]                       : AE17      : input  : 2.5 V             :         : 4         : N              
+in[19]                       : AE18      : input  : 2.5 V             :         : 4         : N              
+in[36]                       : AE19      : input  : 2.5 V             :         : 4         : N              
+GND                          : AE20      : gnd    :                   :         :           :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AE21      :        :                   :         : 4         :                
+in[125]                      : AE22      : input  : 2.5 V             :         : 4         : N              
+in[9]                        : AE23      : input  : 2.5 V             :         : 4         : N              
+GND                          : AE24      : gnd    :                   :         :           :                
+in[124]                      : AE25      : input  : 2.5 V             :         : 5         : N              
+in[15]                       : AE26      : input  : 2.5 V             :         : 5         : N              
+in[49]                       : AF2       : input  : 2.5 V             :         : 3         : N              
+shifted[94]                  : AF3       : output : 2.5 V             :         : 3         : N              
+in[22]                       : AF4       : input  : 2.5 V             :         : 3         : N              
+in[96]                       : AF5       : input  : 2.5 V             :         : 3         : N              
+shifted[103]                 : AF6       : output : 2.5 V             :         : 3         : N              
+in[75]                       : AF7       : input  : 2.5 V             :         : 3         : N              
+shifted[106]                 : AF8       : output : 2.5 V             :         : 3         : N              
+in[87]                       : AF9       : input  : 2.5 V             :         : 3         : N              
+in[5]                        : AF10      : input  : 2.5 V             :         : 3         : N              
+shifted[5]                   : AF11      : output : 2.5 V             :         : 3         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF12      :        :                   :         : 3         :                
+GND+                         : AF13      :        :                   :         : 4         :                
+GND+                         : AF14      :        :                   :         : 4         :                
+in[104]                      : AF15      : input  : 2.5 V             :         : 4         : N              
+in[30]                       : AF16      : input  : 2.5 V             :         : 4         : N              
+shifted[63]                  : AF17      : output : 2.5 V             :         : 4         : N              
+in[31]                       : AF18      : input  : 2.5 V             :         : 4         : N              
+shifted[29]                  : AF19      : output : 2.5 V             :         : 4         : N              
+shifted[36]                  : AF20      : output : 2.5 V             :         : 4         : N              
+shifted[27]                  : AF21      : output : 2.5 V             :         : 4         : N              
+shifted[105]                 : AF22      : output : 2.5 V             :         : 4         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF23      :        :                   :         : 4         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : AF24      :        :                   :         : 4         :                
+shifted[99]                  : AF25      : output : 2.5 V             :         : 4         : N              
+in[106]                      : B1        : input  : 2.5 V             :         : 8         : N              
+shifted[74]                  : B2        : output : 2.5 V             :         : 8         : N              
+GND                          : B3        : gnd    :                   :         :           :                
+shifted[44]                  : B4        : output : 2.5 V             :         : 8         : N              
+shifted[71]                  : B5        : output : 2.5 V             :         : 8         : N              
+shifted[112]                 : B6        : output : 2.5 V             :         : 8         : N              
+in[48]                       : B7        : input  : 2.5 V             :         : 8         : N              
+GND                          : B8        : gnd    :                   :         :           :                
+shifted[4]                   : B9        : output : 2.5 V             :         : 8         : N              
+shifted[118]                 : B10       : output : 2.5 V             :         : 8         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : B11       :        :                   :         : 8         :                
+GND                          : B12       : gnd    :                   :         :           :                
+in[69]                       : B13       : input  : 2.5 V             :         : 8         : N              
+GND+                         : B14       :        :                   :         : 7         :                
+in[64]                       : B15       : input  : 2.5 V             :         : 7         : N              
+GND                          : B16       : gnd    :                   :         :           :                
+in[57]                       : B17       : input  : 2.5 V             :         : 7         : N              
+in[65]                       : B18       : input  : 2.5 V             :         : 7         : N              
+in[21]                       : B19       : input  : 2.5 V             :         : 7         : N              
+GND                          : B20       : gnd    :                   :         :           :                
+in[55]                       : B21       : input  : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : B22       :        :                   :         : 7         :                
+in[98]                       : B23       : input  : 2.5 V             :         : 7         : N              
+GND                          : B24       : gnd    :                   :         :           :                
+in[77]                       : B25       : input  : 2.5 V             :         : 6         : N              
+in[12]                       : B26       : input  : 2.5 V             :         : 6         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : C1        :        :                   :         : 8         :                
+in[28]                       : C2        : input  : 2.5 V             :         : 8         : N              
+shifted[9]                   : C3        : output : 2.5 V             :         : 8         : N              
+in[68]                       : C4        : input  : 2.5 V             :         : 8         : N              
+in[14]                       : C5        : input  : 2.5 V             :         : 8         : N              
+in[110]                      : C6        : input  : 2.5 V             :         : 8         : N              
+in[18]                       : C7        : input  : 2.5 V             :         : 8         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : C8        :        :                   :         : 8         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : C9        :        :                   :         : 8         :                
+in[13]                       : C10       : input  : 2.5 V             :         : 8         : N              
+in[71]                       : C11       : input  : 2.5 V             :         : 8         : N              
+shifted[51]                  : C12       : output : 2.5 V             :         : 8         : N              
+shifted[40]                  : C13       : output : 2.5 V             :         : 8         : N              
+shifted[64]                  : C14       : output : 2.5 V             :         : 7         : N              
+shifted[116]                 : C15       : output : 2.5 V             :         : 7         : N              
+shifted[89]                  : C16       : output : 2.5 V             :         : 7         : N              
+in[7]                        : C17       : input  : 2.5 V             :         : 7         : N              
+shifted[93]                  : C18       : output : 2.5 V             :         : 7         : N              
+shifted[85]                  : C19       : output : 2.5 V             :         : 7         : N              
+shifted[84]                  : C20       : output : 2.5 V             :         : 7         : N              
+in[20]                       : C21       : input  : 2.5 V             :         : 7         : N              
+in[100]                      : C22       : input  : 2.5 V             :         : 7         : N              
+shifted[102]                 : C23       : output : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : C24       :        :                   :         : 6         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : C25       :        :                   :         : 6         :                
+shifted[108]                 : C26       : output : 2.5 V             :         : 6         : N              
+shifted[31]                  : D1        : output : 2.5 V             :         : 8         : N              
+shifted[78]                  : D2        : output : 2.5 V             :         : 8         : N              
+shifted[60]                  : D3        : output : 2.5 V             :         : 8         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : D4        :        :                   :         : 8         :                
+~ALTERA_NCSO~ / RESERVED_INPUT_WITH_WEAK_PULLUP : D5        : input  : 2.5 V             :         : 9         : N              
+~ALTERA_DATA0~ / RESERVED_INPUT_WITH_WEAK_PULLUP : D6        : input  : 2.5 V             :         : 9         : N              
+shifted[82]                  : D7        : output : 2.5 V             :         : 8         : N              
+GND                          : D8        : gnd    :                   :         :           :                
+shifted[110]                 : D9        : output : 2.5 V             :         : 8         : N              
+shifted[68]                  : D10       : output : 2.5 V             :         : 8         : N              
+in[76]                       : D11       : input  : 2.5 V             :         : 8         : N              
+NC                           : D12       :        :                   :         :           :                
+NC                           : D13       :        :                   :         :           :                
+shifted[121]                 : D14       : output : 2.5 V             :         : 8         : N              
+shifted[115]                 : D15       : output : 2.5 V             :         : 7         : N              
+shifted[122]                 : D16       : output : 2.5 V             :         : 7         : N              
+shifted[56]                  : D17       : output : 2.5 V             :         : 7         : N              
+in[61]                       : D18       : input  : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : D19       :        :                   :         : 7         :                
+in[45]                       : D20       : input  : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : D21       :        :                   :         : 7         :                
+in[74]                       : D22       : input  : 2.5 V             :         : 7         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : D23       :        :                   :         : 7         :                
+shifted[49]                  : D24       : output : 2.5 V             :         : 6         : N              
+in[58]                       : D25       : input  : 2.5 V             :         : 6         : N              
+shifted[90]                  : D26       : output : 2.5 V             :         : 6         : N              
+shifted[92]                  : E1        : output : 2.5 V             :         : 8         : N              
+in[60]                       : E2        : input  : 2.5 V             :         : 8         : N              
+GND                          : E3        : gnd    :                   :         :           :                
+GND                          : E4        : gnd    :                   :         :           :                
+nCONFIG                      : E5        :        :                   :         : 9         :                
+~ALTERA_ASDO_DATA1~ / RESERVED_INPUT_WITH_WEAK_PULLUP : E6        : input  : 2.5 V             :         : 9         : N              
+in[127]                      : E7        : input  : 2.5 V             :         : 8         : N              
+GND                          : E8        : gnd    :                   :         :           :                
+in[41]                       : E9        : input  : 2.5 V             :         : 8         : N              
+VCCIO8                       : E10       : power  :                   : 2.5V    : 8         :                
+NC                           : E11       :        :                   :         :           :                
+NC                           : E12       :        :                   :         :           :                
+GND                          : E13       : gnd    :                   :         :           :                
+GND                          : E14       : gnd    :                   :         :           :                
+in[52]                       : E15       : input  : 2.5 V             :         : 7         : N              
+shifted[65]                  : E16       : output : 2.5 V             :         : 7         : N              
+in[42]                       : E17       : input  : 2.5 V             :         : 7         : N              
+GND                          : E18       : gnd    :                   :         :           :                
+NC                           : E19       :        :                   :         :           :                
+shifted[42]                  : E20       : output : 2.5 V             :         : 7         : N              
+in[102]                      : E21       : input  : 2.5 V             :         : 7         : N              
+shifted[41]                  : E22       : output : 2.5 V             :         : 7         : N              
+in[73]                       : E23       : input  : 2.5 V             :         : 7         : N              
+shifted[46]                  : E24       : output : 2.5 V             :         : 6         : N              
+in[23]                       : E25       : input  : 2.5 V             :         : 6         : N              
+in[126]                      : E26       : input  : 2.5 V             :         : 6         : N              
+GND                          : F1        : gnd    :                   :         :           :                
+GND                          : F2        : gnd    :                   :         :           :                
+GXB_NC                       : F3        :        :                   :         : QL1       :                
+GXB_NC                       : F4        :        :                   :         : QL1       :                
+TMS                          : F5        : input  :                   :         : 9         :                
+~ALTERA_DCLK~                : F6        : output : 2.5 V             :         : 9         : N              
+GND                          : F7        : gnd    :                   :         :           :                
+VCCINT                       : F8        : power  :                   : 1.2V    :           :                
+VCCIO8                       : F9        : power  :                   : 2.5V    : 8         :                
+GND                          : F10       : gnd    :                   :         :           :                
+VCCIO8                       : F11       : power  :                   : 2.5V    : 8         :                
+GND                          : F12       : gnd    :                   :         :           :                
+VCCIO8                       : F13       : power  :                   : 2.5V    : 8         :                
+VCCIO8                       : F14       : power  :                   : 2.5V    : 8         :                
+NC                           : F15       :        :                   :         :           :                
+VCCIO7                       : F16       : power  :                   : 2.5V    : 7         :                
+GND                          : F17       : gnd    :                   :         :           :                
+VCCIO7                       : F18       : power  :                   : 2.5V    : 7         :                
+GND                          : F19       : gnd    :                   :         :           :                
+VCCIO7                       : F20       : power  :                   : 2.5V    : 7         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : F21       :        :                   :         : 6         :                
+GND                          : F22       : gnd    :                   :         :           :                
+in[70]                       : F23       : input  : 2.5 V             :         : 6         : N              
+in[78]                       : F24       : input  : 2.5 V             :         : 6         : N              
+GND                          : F25       : gnd    :                   :         :           :                
+in[116]                      : F26       : input  : 2.5 V             :         : 6         : N              
+GXB_GND*                     : G1        :        :                   :         : QL1       :                
+GXB_GND*                     : G2        :        :                   :         : QL1       :                
+GND                          : G3        : gnd    :                   :         :           :                
+GND                          : G4        : gnd    :                   :         :           :                
+VCCL_GXB                     : G5        : power  :                   : 1.2V    :           :                
+TDI                          : G6        : input  :                   :         : 9         :                
+VCCIO9                       : G7        : power  :                   : 2.5V    : 9         :                
+TCK                          : G8        : input  :                   :         : 9         :                
+VCCINT                       : G9        : power  :                   : 1.2V    :           :                
+VCCINT                       : G10       : power  :                   : 1.2V    :           :                
+VCCINT                       : G11       : power  :                   : 1.2V    :           :                
+VCCIO8                       : G12       : power  :                   : 2.5V    : 8         :                
+GND                          : G13       : gnd    :                   :         :           :                
+GND                          : G14       : gnd    :                   :         :           :                
+VCCINT                       : G15       : power  :                   : 1.2V    :           :                
+VCCIO7                       : G16       : power  :                   : 2.5V    : 7         :                
+VCCINT                       : G17       : power  :                   : 1.2V    :           :                
+VCCIO7                       : G18       : power  :                   : 2.5V    : 7         :                
+VCCIO7                       : G19       : power  :                   : 2.5V    : 7         :                
+GND                          : G20       : gnd    :                   :         :           :                
+VCCD_PLL                     : G21       : power  :                   : 1.2V    :           :                
+in[113]                      : G22       : input  : 2.5 V             :         : 6         : N              
+shifted[45]                  : G23       : output : 2.5 V             :         : 6         : N              
+shifted[70]                  : G24       : output : 2.5 V             :         : 6         : N              
+shifted[14]                  : G25       : output : 2.5 V             :         : 6         : N              
+shifted[38]                  : G26       : output : 2.5 V             :         : 6         : N              
+GND                          : H1        : gnd    :                   :         :           :                
+GND                          : H2        : gnd    :                   :         :           :                
+GXB_NC                       : H3        :        :                   :         : QL1       :                
+GXB_NC                       : H4        :        :                   :         : QL1       :                
+VCCL_GXB                     : H5        : power  :                   : 1.2V    :           :                
+VCCA                         : H6        : power  :                   : 2.5V    :           :                
+nCE                          : H7        :        :                   :         : 9         :                
+TDO                          : H8        : output :                   :         : 9         :                
+GND                          : H9        : gnd    :                   :         :           :                
+GND                          : H10       : gnd    :                   :         :           :                
+GND                          : H11       : gnd    :                   :         :           :                
+VCCINT                       : H12       : power  :                   : 1.2V    :           :                
+GND                          : H13       : gnd    :                   :         :           :                
+VCCINT                       : H14       : power  :                   : 1.2V    :           :                
+GND                          : H15       : gnd    :                   :         :           :                
+VCCINT                       : H16       : power  :                   : 1.2V    :           :                
+GND                          : H17       : gnd    :                   :         :           :                
+VCCINT                       : H18       : power  :                   : 1.2V    :           :                
+GND                          : H19       : gnd    :                   :         :           :                
+VCCA                         : H20       : power  :                   : 2.5V    :           :                
+VCCIO6                       : H21       : power  :                   : 2.5V    : 6         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : H22       :        :                   :         : 6         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : H23       :        :                   :         : 6         :                
+in[46]                       : H24       : input  : 2.5 V             :         : 6         : N              
+shifted[11]                  : H25       : output : 2.5 V             :         : 6         : N              
+shifted[48]                  : H26       : output : 2.5 V             :         : 6         : N              
+GXB_GND*                     : J1        :        :                   :         : QL1       :                
+GXB_GND*                     : J2        :        :                   :         : QL1       :                
+GND                          : J3        : gnd    :                   :         :           :                
+GND                          : J4        : gnd    :                   :         :           :                
+VCCH_GXB                     : J5        : power  :                   : 2.5V    :           :                
+VCCD_PLL                     : J6        : power  :                   : 1.2V    :           :                
+GND                          : J7        : gnd    :                   :         :           :                
+GND                          : J8        : gnd    :                   :         :           :                
+VCC_CLKIN8B                  : J9        : power  :                   : 2.5V    : 8B        :                
+VCCINT                       : J10       : power  :                   : 1.2V    :           :                
+VCCINT                       : J11       : power  :                   : 1.2V    :           :                
+GND                          : J12       : gnd    :                   :         :           :                
+VCCINT                       : J13       : power  :                   : 1.2V    :           :                
+GND                          : J14       : gnd    :                   :         :           :                
+VCCINT                       : J15       : power  :                   : 1.2V    :           :                
+GND                          : J16       : gnd    :                   :         :           :                
+VCCINT                       : J17       : power  :                   : 1.2V    :           :                
+GND                          : J18       : gnd    :                   :         :           :                
+VCCINT                       : J19       : power  :                   : 1.2V    :           :                
+GND                          : J20       : gnd    :                   :         :           :                
+VCCIO6                       : J21       : power  :                   : 2.5V    : 6         :                
+GND                          : J22       : gnd    :                   :         :           :                
+in[38]                       : J23       : input  : 2.5 V             :         : 6         : N              
+shifted[87]                  : J24       : output : 2.5 V             :         : 6         : N              
+in[16]                       : J25       : input  : 2.5 V             :         : 6         : N              
+shifted[2]                   : J26       : output : 2.5 V             :         : 6         : N              
+GND                          : K1        : gnd    :                   :         :           :                
+GND                          : K2        : gnd    :                   :         :           :                
+GXB_NC                       : K3        :        :                   :         : QL1       :                
+GXB_NC                       : K4        :        :                   :         : QL1       :                
+VCCA_GXB                     : K5        : power  :                   : 2.5V    :           :                
+GND                          : K6        : gnd    :                   :         :           :                
+VCCA                         : K7        : power  :                   : 2.5V    :           :                
+VCCINT                       : K8        : power  :                   : 1.2V    :           :                
+GXB_GND*                     : K9        :        :                   :         : 8B        :                
+GXB_GND*                     : K10       :        :                   :         : 8B        :                
+GND                          : K11       : gnd    :                   :         :           :                
+VCCINT                       : K12       : power  :                   : 1.2V    :           :                
+GND                          : K13       : gnd    :                   :         :           :                
+VCC_CLKIN8A                  : K14       : power  :                   : 2.5V    : 8A        :                
+GND                          : K15       : gnd    :                   :         :           :                
+VCCINT                       : K16       : power  :                   : 1.2V    :           :                
+GND                          : K17       : gnd    :                   :         :           :                
+VCCINT                       : K18       : power  :                   : 1.2V    :           :                
+GND                          : K19       : gnd    :                   :         :           :                
+in[112]                      : K20       : input  : 2.5 V             :         : 6         : N              
+shifted[52]                  : K21       : output : 2.5 V             :         : 6         : N              
+in[43]                       : K22       : input  : 2.5 V             :         : 6         : N              
+shifted[30]                  : K23       : output : 2.5 V             :         : 6         : N              
+shifted[80]                  : K24       : output : 2.5 V             :         : 6         : N              
+GND                          : K25       : gnd    :                   :         :           :                
+shifted[33]                  : K26       : output : 2.5 V             :         : 6         : N              
+GXB_GND*                     : L1        :        :                   :         : QL1       :                
+GXB_GND*                     : L2        :        :                   :         : QL1       :                
+GND                          : L3        : gnd    :                   :         :           :                
+GND                          : L4        : gnd    :                   :         :           :                
+VCCL_GXB                     : L5        : power  :                   : 1.2V    :           :                
+VCCD_PLL                     : L6        : power  :                   : 1.2V    :           :                
+VCCINT                       : L7        : power  :                   : 1.2V    :           :                
+GND                          : L8        : gnd    :                   :         :           :                
+GXB_GND*                     : L9        :        :                   :         : 8B        :                
+GXB_GND*                     : L10       :        :                   :         : 8B        :                
+VCCINT                       : L11       : power  :                   : 1.2V    :           :                
+GND                          : L12       : gnd    :                   :         :           :                
+VCCINT                       : L13       : power  :                   : 1.2V    :           :                
+GXB_GND*                     : L14       :        :                   :         : 8A        :                
+GXB_GND*                     : L15       :        :                   :         : 8A        :                
+GND                          : L16       : gnd    :                   :         :           :                
+VCCINT                       : L17       : power  :                   : 1.2V    :           :                
+GND                          : L18       : gnd    :                   :         :           :                
+in[17]                       : L19       : input  : 2.5 V             :         : 6         : N              
+VCCIO6                       : L20       : power  :                   : 2.5V    : 6         :                
+in[2]                        : L21       : input  : 2.5 V             :         : 6         : N              
+in[3]                        : L22       : input  : 2.5 V             :         : 6         : N              
+in[33]                       : L23       : input  : 2.5 V             :         : 6         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : L24       :        :                   :         : 6         :                
+shifted[15]                  : L25       : output : 2.5 V             :         : 6         : N              
+in[47]                       : L26       : input  : 2.5 V             :         : 6         : N              
+GND                          : M1        : gnd    :                   :         :           :                
+GND                          : M2        : gnd    :                   :         :           :                
+GXB_NC                       : M3        :        :                   :         : QL1       :                
+GXB_NC                       : M4        :        :                   :         : QL1       :                
+VCCH_GXB                     : M5        : power  :                   : 2.5V    :           :                
+VCCD_PLL                     : M6        : power  :                   : 1.2V    :           :                
+GND                          : M7        : gnd    :                   :         :           :                
+VCCINT                       : M8        : power  :                   : 1.2V    :           :                
+GND                          : M9        : gnd    :                   :         :           :                
+VCCINT                       : M10       : power  :                   : 1.2V    :           :                
+GND                          : M11       : gnd    :                   :         :           :                
+VCCINT                       : M12       : power  :                   : 1.2V    :           :                
+GND                          : M13       : gnd    :                   :         :           :                
+VCCINT                       : M14       : power  :                   : 1.2V    :           :                
+GND                          : M15       : gnd    :                   :         :           :                
+VCCINT                       : M16       : power  :                   : 1.2V    :           :                
+GND                          : M17       : gnd    :                   :         :           :                
+VCCINT                       : M18       : power  :                   : 1.2V    :           :                
+shifted[39]                  : M19       : output : 2.5 V             :         : 6         : N              
+VCCIO6                       : M20       : power  :                   : 2.5V    : 6         :                
+GND                          : M21       : gnd    :                   :         :           :                
+shifted[3]                   : M22       : output : 2.5 V             :         : 6         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : M23       :        :                   :         : 6         :                
+shifted[95]                  : M24       : output : 2.5 V             :         : 6         : N              
+shifted[81]                  : M25       : output : 2.5 V             :         : 6         : N              
+in[39]                       : M26       : input  : 2.5 V             :         : 6         : N              
+GXB_GND*                     : N1        :        :                   :         : QL1       :                
+GXB_GND*                     : N2        :        :                   :         : QL1       :                
+GND                          : N3        : gnd    :                   :         :           :                
+GND                          : N4        : gnd    :                   :         :           :                
+VCCA_GXB                     : N5        : power  :                   : 2.5V    :           :                
+GND                          : N6        : gnd    :                   :         :           :                
+VCCA                         : N7        : power  :                   : 2.5V    :           :                
+GND                          : N8        : gnd    :                   :         :           :                
+VCCINT                       : N9        : power  :                   : 1.2V    :           :                
+GND                          : N10       : gnd    :                   :         :           :                
+VCCINT                       : N11       : power  :                   : 1.2V    :           :                
+GND                          : N12       : gnd    :                   :         :           :                
+VCCINT                       : N13       : power  :                   : 1.2V    :           :                
+GND                          : N14       : gnd    :                   :         :           :                
+VCCINT                       : N15       : power  :                   : 1.2V    :           :                
+GND                          : N16       : gnd    :                   :         :           :                
+VCCINT                       : N17       : power  :                   : 1.2V    :           :                
+GND                          : N18       : gnd    :                   :         :           :                
+shifted[37]                  : N19       : output : 2.5 V             :         : 6         : N              
+in[37]                       : N20       : input  : 2.5 V             :         : 6         : N              
+VCCIO6                       : N21       : power  :                   : 2.5V    : 6         :                
+RESERVED_INPUT_WITH_WEAK_PULLUP : N22       :        :                   :         : 6         :                
+shifted[126]                 : N23       : output : 2.5 V             :         : 6         : N              
+in[63]                       : N24       : input  : 2.5 V             :         : 6         : N              
+in[94]                       : N25       : input  : 2.5 V             :         : 6         : N              
+in[95]                       : N26       : input  : 2.5 V             :         : 6         : N              
+GND                          : P1        : gnd    :                   :         :           :                
+GND                          : P2        : gnd    :                   :         :           :                
+GXB_NC                       : P3        :        :                   :         : QL0       :                
+GXB_NC                       : P4        :        :                   :         : QL0       :                
+VCCL_GXB                     : P5        : power  :                   : 1.2V    :           :                
+GND                          : P6        : gnd    :                   :         :           :                
+VCCA                         : P7        : power  :                   : 2.5V    :           :                
+VCCINT                       : P8        : power  :                   : 1.2V    :           :                
+GND                          : P9        : gnd    :                   :         :           :                
+VCCINT                       : P10       : power  :                   : 1.2V    :           :                
+GND                          : P11       : gnd    :                   :         :           :                
+VCCINT                       : P12       : power  :                   : 1.2V    :           :                
+GND                          : P13       : gnd    :                   :         :           :                
+VCCINT                       : P14       : power  :                   : 1.2V    :           :                
+GND                          : P15       : gnd    :                   :         :           :                
+VCCINT                       : P16       : power  :                   : 1.2V    :           :                
+GND                          : P17       : gnd    :                   :         :           :                
+VCCINT                       : P18       : power  :                   : 1.2V    :           :                
+shifted[54]                  : P19       : output : 2.5 V             :         : 5         : N              
+in[105]                      : P20       : input  : 2.5 V             :         : 5         : N              
+VCCIO5                       : P21       : power  :                   : 2.5V    : 5         :                
+GND                          : P22       : gnd    :                   :         :           :                
+shifted[127]                 : P23       : output : 2.5 V             :         : 5         : N              
+shifted[73]                  : P24       : output : 2.5 V             :         : 5         : N              
+GND                          : P25       : gnd    :                   :         :           :                
+GND+                         : P26       :        :                   :         : 5         :                
+GXB_GND*                     : R1        :        :                   :         : QL0       :                
+GXB_GND*                     : R2        :        :                   :         : QL0       :                
+GND                          : R3        : gnd    :                   :         :           :                
+GND                          : R4        : gnd    :                   :         :           :                
+VCCH_GXB                     : R5        : power  :                   : 2.5V    :           :                
+VCCD_PLL                     : R6        : power  :                   : 1.2V    :           :                
+VCCINT                       : R7        : power  :                   : 1.2V    :           :                
+GND                          : R8        : gnd    :                   :         :           :                
+VCCINT                       : R9        : power  :                   : 1.2V    :           :                
+GND                          : R10       : gnd    :                   :         :           :                
+VCCINT                       : R11       : power  :                   : 1.2V    :           :                
+GND                          : R12       : gnd    :                   :         :           :                
+VCCINT                       : R13       : power  :                   : 1.2V    :           :                
+GND                          : R14       : gnd    :                   :         :           :                
+VCCINT                       : R15       : power  :                   : 1.2V    :           :                
+GND                          : R16       : gnd    :                   :         :           :                
+VCCINT                       : R17       : power  :                   : 1.2V    :           :                
+GND                          : R18       : gnd    :                   :         :           :                
+in[97]                       : R19       : input  : 2.5 V             :         : 5         : N              
+shifted[34]                  : R20       : output : 2.5 V             :         : 5         : N              
+VCCIO5                       : R21       : power  :                   : 2.5V    : 5         :                
+in[118]                      : R22       : input  : 2.5 V             :         : 5         : N              
+in[88]                       : R23       : input  : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : R24       :        :                   :         : 5         :                
+shifted[120]                 : R25       : output : 2.5 V             :         : 5         : N              
+GND+                         : R26       :        :                   :         : 5         :                
+GND                          : T1        : gnd    :                   :         :           :                
+GND                          : T2        : gnd    :                   :         :           :                
+GXB_NC                       : T3        :        :                   :         : QL0       :                
+GXB_NC                       : T4        :        :                   :         : QL0       :                
+VCCA_GXB                     : T5        : power  :                   : 2.5V    :           :                
+VCCD_PLL                     : T6        : power  :                   : 1.2V    :           :                
+GND                          : T7        : gnd    :                   :         :           :                
+VCCINT                       : T8        : power  :                   : 1.2V    :           :                
+GXB_GND*                     : T9        :        :                   :         : 3B        :                
+GXB_GND*                     : T10       :        :                   :         : 3B        :                
+GND                          : T11       : gnd    :                   :         :           :                
+VCCINT                       : T12       : power  :                   : 1.2V    :           :                
+GND                          : T13       : gnd    :                   :         :           :                
+GXB_GND*                     : T14       :        :                   :         : 3A        :                
+GXB_GND*                     : T15       :        :                   :         : 3A        :                
+VCCINT                       : T16       : power  :                   : 1.2V    :           :                
+GND                          : T17       : gnd    :                   :         :           :                
+VCCINT                       : T18       : power  :                   : 1.2V    :           :                
+shifted[123]                 : T19       : output : 2.5 V             :         : 5         : N              
+VCCIO5                       : T20       : power  :                   : 2.5V    : 5         :                
+in[122]                      : T21       : input  : 2.5 V             :         : 5         : N              
+in[80]                       : T22       : input  : 2.5 V             :         : 5         : N              
+shifted[32]                  : T23       : output : 2.5 V             :         : 5         : N              
+in[34]                       : T24       : input  : 2.5 V             :         : 5         : N              
+shifted[50]                  : T25       : output : 2.5 V             :         : 5         : N              
+shifted[97]                  : T26       : output : 2.5 V             :         : 5         : N              
+GXB_GND*                     : U1        :        :                   :         : QL0       :                
+GXB_GND*                     : U2        :        :                   :         : QL0       :                
+GND                          : U3        : gnd    :                   :         :           :                
+GND                          : U4        : gnd    :                   :         :           :                
+VCCL_GXB                     : U5        : power  :                   : 1.2V    :           :                
+GND                          : U6        : gnd    :                   :         :           :                
+VCCA                         : U7        : power  :                   : 2.5V    :           :                
+GND                          : U8        : gnd    :                   :         :           :                
+GXB_GND*                     : U9        :        :                   :         : 3B        :                
+GXB_GND*                     : U10       :        :                   :         : 3B        :                
+VCCINT                       : U11       : power  :                   : 1.2V    :           :                
+GND                          : U12       : gnd    :                   :         :           :                
+VCCINT                       : U13       : power  :                   : 1.2V    :           :                
+VCC_CLKIN3A                  : U14       : power  :                   : 2.5V    : 3A        :                
+VCCINT                       : U15       : power  :                   : 1.2V    :           :                
+GND                          : U16       : gnd    :                   :         :           :                
+VCCINT                       : U17       : power  :                   : 1.2V    :           :                
+GND                          : U18       : gnd    :                   :         :           :                
+in[91]                       : U19       : input  : 2.5 V             :         : 5         : N              
+VCCIO5                       : U20       : power  :                   : 2.5V    : 5         :                
+GND                          : U21       : gnd    :                   :         :           :                
+in[117]                      : U22       : input  : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : U23       :        :                   :         : 5         :                
+shifted[104]                 : U24       : output : 2.5 V             :         : 5         : N              
+in[114]                      : U25       : input  : 2.5 V             :         : 5         : N              
+shifted[16]                  : U26       : output : 2.5 V             :         : 5         : N              
+GND                          : V1        : gnd    :                   :         :           :                
+GND                          : V2        : gnd    :                   :         :           :                
+GXB_NC                       : V3        :        :                   :         : QL0       :                
+GXB_NC                       : V4        :        :                   :         : QL0       :                
+VCCH_GXB                     : V5        : power  :                   : 2.5V    :           :                
+VCCD_PLL                     : V6        : power  :                   : 1.2V    :           :                
+GND                          : V7        : gnd    :                   :         :           :                
+VCCINT                       : V8        : power  :                   : 1.2V    :           :                
+VCC_CLKIN3B                  : V9        : power  :                   : 2.5V    : 3B        :                
+VCCINT                       : V10       : power  :                   : 1.2V    :           :                
+GND                          : V11       : gnd    :                   :         :           :                
+VCCINT                       : V12       : power  :                   : 1.2V    :           :                
+GND                          : V13       : gnd    :                   :         :           :                
+VCCINT                       : V14       : power  :                   : 1.2V    :           :                
+GND                          : V15       : gnd    :                   :         :           :                
+VCCINT                       : V16       : power  :                   : 1.2V    :           :                
+GND                          : V17       : gnd    :                   :         :           :                
+VCCINT                       : V18       : power  :                   : 1.2V    :           :                
+GND                          : V19       : gnd    :                   :         :           :                
+VCCIO5                       : V20       : power  :                   : 2.5V    : 5         :                
+shifted[57]                  : V21       : output : 2.5 V             :         : 5         : N              
+RESERVED_INPUT_WITH_WEAK_PULLUP : V22       :        :                   :         : 5         :                
+in[93]                       : V23       : input  : 2.5 V             :         : 5         : N              
+shifted[125]                 : V24       : output : 2.5 V             :         : 5         : N              
+GND                          : V25       : gnd    :                   :         :           :                
+in[83]                       : V26       : input  : 2.5 V             :         : 5         : N              
+GXB_GND*                     : W1        :        :                   :         : QL0       :                
+GXB_GND*                     : W2        :        :                   :         : QL0       :                
+GND                          : W3        : gnd    :                   :         :           :                
+GND                          : W4        : gnd    :                   :         :           :                
+VCCA_GXB                     : W5        : power  :                   : 2.5V    :           :                
+VCCA                         : W6        : power  :                   : 2.5V    :           :                
+MSEL3                        : W7        :        :                   :         : 3         :                
+VCCIO3                       : W8        : power  :                   : 2.5V    : 3         :                
+VCCINT                       : W9        : power  :                   : 1.2V    :           :                
+GND                          : W10       : gnd    :                   :         :           :                
+VCCINT                       : W11       : power  :                   : 1.2V    :           :                
+GND                          : W12       : gnd    :                   :         :           :                
+VCCINT                       : W13       : power  :                   : 1.2V    :           :                
+GND                          : W14       : gnd    :                   :         :           :                
+VCCINT                       : W15       : power  :                   : 1.2V    :           :                
+GND                          : W16       : gnd    :                   :         :           :                
+VCCINT                       : W17       : power  :                   : 1.2V    :           :                
+GND                          : W18       : gnd    :                   :         :           :                
+VCCINT                       : W19       : power  :                   : 1.2V    :           :                
+GND                          : W20       : gnd    :                   :         :           :                
+VCCA                         : W21       : power  :                   : 2.5V    :           :                
+in[25]                       : W22       : input  : 2.5 V             :         : 5         : N              
+in[29]                       : W23       : input  : 2.5 V             :         : 5         : N              
+shifted[77]                  : W24       : output : 2.5 V             :         : 5         : N              
+in[109]                      : W25       : input  : 2.5 V             :         : 5         : N              
+in[32]                       : W26       : input  : 2.5 V             :         : 5         : N              
+GND                          : Y1        : gnd    :                   :         :           :                
+GND                          : Y2        : gnd    :                   :         :           :                
+GXB_NC                       : Y3        :        :                   :         : QL0       :                
+GXB_NC                       : Y4        :        :                   :         : QL0       :                
+VCCL_GXB                     : Y5        : power  :                   : 1.2V    :           :                
+MSEL2                        : Y6        :        :                   :         : 3         :                
+MSEL1                        : Y7        :        :                   :         : 3         :                
+GND                          : Y8        : gnd    :                   :         :           :                
+GND                          : Y9        : gnd    :                   :         :           :                
+VCCINT                       : Y10       : power  :                   : 1.2V    :           :                
+GND                          : Y11       : gnd    :                   :         :           :                
+VCCINT                       : Y12       : power  :                   : 1.2V    :           :                
+GND                          : Y13       : gnd    :                   :         :           :                
+VCCINT                       : Y14       : power  :                   : 1.2V    :           :                
+VCCIO4                       : Y15       : power  :                   : 2.5V    : 4         :                
+GND                          : Y16       : gnd    :                   :         :           :                
+GND                          : Y17       : gnd    :                   :         :           :                
+GND                          : Y18       : gnd    :                   :         :           :                
+VCCIO4                       : Y19       : power  :                   : 2.5V    : 4         :                
+VCCD_PLL                     : Y20       : power  :                   : 1.2V    :           :                
+shifted[117]                 : Y21       : output : 2.5 V             :         : 4         : N              
+shifted[101]                 : Y22       : output : 2.5 V             :         : 5         : N              
+in[56]                       : Y23       : input  : 2.5 V             :         : 5         : N              
+shifted[53]                  : Y24       : output : 2.5 V             :         : 5         : N              
+shifted[26]                  : Y25       : output : 2.5 V             :         : 5         : N              
+in[8]                        : Y26       : input  : 2.5 V             :         : 5         : N              

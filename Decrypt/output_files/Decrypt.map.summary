@@ -1,0 +1,18 @@
+Analysis & Synthesis Status : Successful - Mon Aug 04 20:12:04 2025
+Quartus II 64-Bit Version : 13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+Revision Name : Decrypt
+Top-level Entity Name : AES_Decrypt
+Family : Cyclone IV GX
+Total logic elements : 48,713
+    Total combinational functions : 48,713
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 384
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total GXB Receiver Channel PCS : 0
+Total GXB Receiver Channel PMA : 0
+Total GXB Transmitter Channel PCS : 0
+Total GXB Transmitter Channel PMA : 0
+Total PLLs : 0
